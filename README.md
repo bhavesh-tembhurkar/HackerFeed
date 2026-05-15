@@ -2,6 +2,9 @@
 
 A premium, high-performance Hacker News reader built with **SwiftUI**, **SwiftData**, and **Swift 6**. This app focuses on a clean, modern aesthetic with robust offline capabilities.
 
+## 📺 Video Walkthrough
+[**Watch the 3-minute Video Walkthrough here**](https://drive.google.com/file/d/1UgN-HiKRXQpqjoAMAnhkqVvKYHArMJHo/view?usp=drivesdk)
+
 ---
 
 ## 🚀 Key Features
